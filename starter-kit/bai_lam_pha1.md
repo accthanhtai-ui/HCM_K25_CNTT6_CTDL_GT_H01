@@ -3,7 +3,7 @@
 - **Mã đề:** 05
 - **Họ tên:** Hồ Thanh Tài
 - **Lớp:** CNTT6
-- **Link repository:**
+- **Link repository:**https://github.com/accthanhtai-ui/HCM_K25_CNTT6_CTDL_GT_H01
 - **Hệ điều hành (Windows/macOS):** windows
 - **Phiên bản Python (gõ `python --version`):**
 
