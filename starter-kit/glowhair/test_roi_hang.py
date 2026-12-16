@@ -1,15 +1,26 @@
-"""Mục 4.7 (Pha 2): kiểm thử phương thức roi_hang của LinkedQueue.
-Chạy trong thư mục glowhair: python -m pytest -q test_roi_hang.py
-Khi viết thân hàm test, xoá dòng assert False đi kèm.
-"""
+
+"""Mục 4.7 (Pha 2): kiểm thử phương thức roi_hang của LinkedQueue."""
+
 from hang_doi import LinkedQueue
 
 
 def test_roi_khach_cuoi_hang():
-    # HOAN_THIEN
-    assert False, "Chưa viết test"
+    q = LinkedQueue()
+    q.enqueue("KH-01")
+    q.enqueue("KH-02")
+    q.enqueue("KH-03")
+
+    assert q.roi_hang("KH-03") == True
+    assert q.to_list() == ["KH-01", "KH-02"]
+    assert q.size() == 2
 
 
 def test_roi_khach_dau_hang():
-    # HOAN_THIEN
-    assert False, "Chưa viết test"
+    q = LinkedQueue()
+    q.enqueue("KH-01")
+    q.enqueue("KH-02")
+    q.enqueue("KH-03")
+
+    assert q.roi_hang("KH-01") == True
+    assert q.to_list() == ["KH-02", "KH-03"]
+    assert q.size() == 2
